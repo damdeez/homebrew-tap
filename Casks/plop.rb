@@ -1,6 +1,6 @@
 cask "plop" do
-  version "0.5.1"
-  sha256 "f1dabf1958f69e6351458f5e6c0d11ebf26f96178e5996a59aa54459c97c128e"
+  version "0.6.0"
+  sha256 "9eba80a07e0e8d6c38604ca1283773abd9ba04ca2088af482c0f48c0204c833d"
 
   url "https://github.com/damdeez/plop/releases/download/v#{version}/Plop.zip"
   name "Plop"
